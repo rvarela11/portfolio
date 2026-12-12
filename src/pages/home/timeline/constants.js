@@ -16,7 +16,8 @@ const SKILL = {
 };
 
 // Each project's tech comes from its work page data, so the timeline and the project page always list the same stack
-const getWorkTech = (slug) => WORK_PROJECTS.find((project) => project.slug === slug)?.tech ?? [];
+const getWorkTech = (slug) =>
+  WORK_PROJECTS.find((project) => project.slug === slug)?.tech ?? [];
 
 // NOTE: Data from https://www.linkedin.com/in/rvarela11
 export const EXPERIENCES = [
@@ -122,7 +123,7 @@ export const PROJECTS = [
       project: 'Pay My Lawyer',
     },
     skills: getWorkTech('pay-my-lawyer'),
-    title: 'Lead Engineer',
+    title: 'Founding Engineer',
   },
   {
     date: '03/2022 - 03/2023',

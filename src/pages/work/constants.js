@@ -50,17 +50,24 @@ export const PROJECTS = [
       code: 'https://github.com/rvarela11/pay-my-lawyer',
       demo: 'https://rvarela11.github.io/pay-my-lawyer/',
     },
-    outcome: 'Redesigning it for Pizaña Law Firm, an immigration practice in Brownsville, Texas.',
+    outcome:
+      'Redesigning it for Pizaña Law Firm, an immigration practice in Brownsville, Texas.',
     phases: [
       { status: PHASE_STATUS.inProgress, title: 'Website and enrollment' },
       { status: PHASE_STATUS.next, title: 'Portal' },
       { status: PHASE_STATUS.planned, title: 'Backend' },
     ],
-    role: 'Lead Engineer',
+    role: 'Founding Engineer',
     slug: 'pay-my-lawyer',
     summary: 'Payment processing, invoicing and client records for law firms.',
-    team: 'Solo',
-    tech: [TECH.vite, TECH.react, TECH.typeScript, TECH.materialUI, TECH.vitest],
+    team: 'Led 2 engineers',
+    tech: [
+      TECH.vite,
+      TECH.react,
+      TECH.typeScript,
+      TECH.materialUI,
+      TECH.vitest,
+    ],
     title: 'Pay My Lawyer',
   },
   {
@@ -97,10 +104,12 @@ export const PROJECTS = [
       site: '/images/MV3/sites/home.png',
     },
     linksNote: 'Sites offline',
-    outcome: 'Sold out all 6,500 characters. Shipped two production apps, which have since been taken offline.',
+    outcome:
+      'Sold out all 6,500 characters. Shipped two production apps, which have since been taken offline.',
     role: 'Senior Front-End Engineer',
     slug: 'mv3',
-    summary: 'Collectible characters for a cinematic universe, from the sold-out mint to the collector hub.',
+    summary:
+      'Collectible characters for a cinematic universe, from the sold-out mint to the collector hub.',
     team: 'Led 3 front-end engineers',
     tech: [
       TECH.next,
@@ -139,10 +148,12 @@ export const PROJECTS = [
       code: 'https://github.com/rvarela11/camp-cosmos',
       demo: 'https://camp-cosmos.vercel.app',
     },
-    outcome: 'Delivered the full site in four months, mint flow included, and handed it off to the team connecting the contract, as scoped.',
+    outcome:
+      'Delivered the full site in four months, mint flow included, and handed it off to the team connecting the contract, as scoped.',
     role: 'Senior Front-End Engineer',
     slug: 'camp-cosmos',
-    summary: 'Website for Camp Cosmos, a 10,000-piece collectible art project about protecting the planet.',
+    summary:
+      'Website for Camp Cosmos, a 10,000-piece collectible art project about protecting the planet.',
     team: 'Led 2 engineers and 1 designer',
     tech: [TECH.next, TECH.react, TECH.materialUI, TECH.sass],
     title: 'Camp Cosmos',
