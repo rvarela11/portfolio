@@ -16,11 +16,24 @@ const SKILL = {
 };
 
 // Each project's tech comes from its work page data, so the timeline and the project page always list the same stack
-const getWorkTech = (slug) =>
-  WORK_PROJECTS.find((project) => project.slug === slug)?.tech ?? [];
+const getWorkTech = (slug) => WORK_PROJECTS.find((project) => project.slug === slug)?.tech ?? [];
 
 // NOTE: Data from https://www.linkedin.com/in/rvarela11
 export const EXPERIENCES = [
+  {
+    date: '11/2026 - Present',
+    description: [
+      'Designing and building a payments platform for law firms from an outsourced codebase that never launched.',
+    ],
+    employer: 'Pay My Lawyer · Part-time',
+    image: '/logos/pay_my_lawyer_logo.png',
+    link: {
+      href: `${ROUTES.work}/pay-my-lawyer`,
+      project: 'Pay My Lawyer',
+    },
+    skills: getWorkTech('pay-my-lawyer'),
+    title: 'Founding Engineer',
+  },
   {
     date: '03/2024 - 11/2026',
     description: [
@@ -111,20 +124,6 @@ export const EXPERIENCES = [
 
 // NOTE: Data from https://www.linkedin.com/in/rvarela11
 export const PROJECTS = [
-  {
-    date: '11/2026 - Present',
-    description: [
-      'Designing and building Pay My Lawyer solo, a payments platform for law firms that another team built but never launched. Designed and rebuilt the website and enrollment flow in React and TypeScript, with a separate setup path for each payment provider (Dwolla and Usio), per-screen validation, and CI that lints, tests and builds every pull request.',
-    ],
-    employer: 'Pay My Lawyer',
-    image: '/logos/pay_my_lawyer_logo.png',
-    link: {
-      href: `${ROUTES.work}/pay-my-lawyer`,
-      project: 'Pay My Lawyer',
-    },
-    skills: getWorkTech('pay-my-lawyer'),
-    title: 'Founding Engineer',
-  },
   {
     date: '03/2022 - 03/2023',
     description: [
