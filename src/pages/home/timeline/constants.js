@@ -38,6 +38,7 @@ export const EXPERIENCES = [
     date: '03/2024 - 11/2026',
     description: [
       'Modernized front-end architecture using React and TypeScript, improving scalability and developer velocity.',
+      "Collaborated with Product and Design to build the AWS Supply Chain drag-and-drop home page, which became the app's UI benchmark.",
       'Resolved 100% of critical security vulnerabilities in the search-ui library, automated 42% of tests with Cypress reducing manual QA effort, and prototyped an AI-powered natural language search tool adopted internally.',
     ],
     employer: 'DISCO',
