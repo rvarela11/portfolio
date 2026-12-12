@@ -60,7 +60,7 @@ export const PROJECTS = [
     role: 'Founding Engineer',
     slug: 'pay-my-lawyer',
     summary: 'Payment processing, invoicing and client records for law firms.',
-    team: 'Led 2 engineers',
+    team: 'Leading a team of 2 engineers',
     tech: [
       TECH.vite,
       TECH.react,
