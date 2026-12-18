@@ -23,7 +23,7 @@ export const EXPERIENCES = [
   {
     date: '11/2026 - Present',
     description: [
-      'Designing and building a payments platform for law firms from an outsourced codebase that never launched.',
+      'Designing and building a payments platform for law firms.',
     ],
     employer: 'Pay My Lawyer · Part-time',
     image: '/logos/pay_my_lawyer_logo.png',
